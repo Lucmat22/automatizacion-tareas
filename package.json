@@ -1,0 +1,12 @@
+{
+  "name": "automatizacion-tareas",
+  "version": "1.0.0",
+  "description": "Coleccion de scripts de automatizacion en Node.js puro: respaldos con rotacion, monitor de sitios web y organizador de archivos",
+  "license": "MIT",
+  "scripts": {
+    "respaldo": "node scripts/respaldo.js",
+    "monitor": "node scripts/monitor-sitios.js",
+    "organizar": "node scripts/organizador.js",
+    "test": "node --test test/respaldo.test.js test/monitor.test.js test/organizador.test.js"
+  }
+}
