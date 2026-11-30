@@ -1,0 +1,8 @@
+{
+  "intervaloSegundos": 60,
+  "timeoutMs": 5000,
+  "sitios": [
+    { "nombre": "Example", "url": "https://example.com" },
+    { "nombre": "Node.js", "url": "https://nodejs.org" }
+  ]
+}
